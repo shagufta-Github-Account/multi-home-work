@@ -1,0 +1,30 @@
+
+#myInput{
+display: flex;
+justify-content: center;
+align-items: center;
+
+margin-top: 50px;
+margin-left: 80px;
+padding-left: 20px;
+padding-top: 10px;
+padding-bottom: 10px;
+
+
+}
+body{
+    background-color: aqua;
+}
+#myInput:active{
+background-color: rgb(19, 179, 59);
+}
+
+#myInput:hover{
+    background-color: brown;
+}
+#myInput:focus{
+    background-color: orange;
+}
+
+
+

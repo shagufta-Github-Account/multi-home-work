@@ -1,0 +1,54 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+#Background{
+     background-color: aquamarine;
+     height: 100vh;
+     width: 100%;
+     display: flex;
+     justify-content: center;
+     align-items: center;
+
+}
+#Calculator_Mainbody{
+     height:auto ;
+     width: auto;
+    background-color: rgb(121, 113, 113);
+    padding: 12px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow:10px 10px 0px rgba(rgb(167, 155, 155), rgb(129, 175, 129), rgb(158, 158, 180), alpha) ;
+
+    
+    
+}
+
+
+#screen{
+    width: 160px;
+    height: 35px;
+    border-radius: 8px;
+    padding: 5px;
+    text-align: right;
+}
+
+
+.btn{
+    height: 40px;
+    width: 45px;
+    margin: 3px;
+    border-radius: 12px;
+    font-size: 12px;
+    
+}
+
+
+
+
+
+
+

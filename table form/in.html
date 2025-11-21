@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>form in Table </title>
+    <link rel="stylesheet" href="s.css">
+</head>
+<body background="road-8395119_1280.jpg">
+    <br>
+    <table>
+        <tr>
+            <th colspan="2">Sign up</th>
+        </tr>
+        <tr>
+            <th>Name:</th>
+            <th><input type="text" id="pass" placeholder="Enter your name" autocomplete="off"></th>
+        </tr>
+        
+        <tr>
+            <th>passward:</th>
+            <th><input type="password" id="pass" placeholder="Enter your passward"></th>
+        </tr>
+        
+        <tr>
+            <th>Telephone:</th>
+            <th><input type="tel" pattern="[0-9]{4}-[0-9]{4}-[0-9]{3}" placeholder="xxxx xxxx xxx"></th>
+        </tr>
+        <tr>
+            <th>Email adress:</th>
+            <th><input type="email" id="myemail" required></th>
+        </tr>
+        <tr>
+            <th>Gender:</th>
+            <th><input type="radio" name="Gender">Male <input type="radio" name="Gender">Female</th>
+        </tr>
+        <tr>
+            <th>Date of birth:</th>
+            <th><input type="date"></th>
+        </tr>
+        <tr>
+        <th>Age:</th>
+        <th><input type="number" id="Age" min="18" max="35"></th>
+        </tr>
+        <tr>
+        <th>select country:</th>
+        
+        
+             </tr> 
+        <tr>
+            <th>Hobbies:</th>
+             <th>Cricket: <input type="checkbox"></th>
+            <th>Football:</th>
+            <th><input type="checkbox"></th>
+            <th>Hockey:</th>
+            <th><input type="checkbox"></th>
+            </tr>
+            <tr>
+                <th>comments:</th>
+                <th><input type="comments" rows ="5" cols="40"></th>
+            </tr>
+            <tr>
+                <th>your pic:</th>
+                <th><input type="file"></th>
+            </tr>
+            <tr>
+                <th><input type="reset"></th>
+                <th><input type="submit"></th>
+            </tr>
+            
+        </table>
+
+    
+    
+</body>
+</html>

@@ -1,0 +1,11 @@
+table{
+    width: 70%;
+
+}
+
+table,td,th{
+    background-color: rgb(216, 216, 38);
+    border: 2px solid black;
+}
+
+

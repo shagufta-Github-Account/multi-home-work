@@ -1,0 +1,36 @@
+body{
+    background-image: url(draw-3583548_1280.webp);
+}
+
+Div {
+    height: 100px;
+    width: 100px;
+    background-color: light rgb(6, 27, 121);
+    border: 2px solid;
+    background-color: rgb(177, 14, 141);
+    font-size: 40px;
+    border-radius: 50%;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#myDiv2{
+    background-color: rgb(83, 83, 143);
+}
+
+#myDiv3{
+    background-color: lightgreen;
+}
+
+body p{
+    color: white;
+}
+
+
+
+
+
+

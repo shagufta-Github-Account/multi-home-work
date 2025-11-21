@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    height: 100vh;
+    background-color: rgb(161, 154, 154);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+#mainDiv{
+    height: 350px;
+    width:400px ;
+    background-color: white;
+    padding: 4px;
+
+
+
+}
+
+#topDiv{
+    width: 100%;
+    height: 40px;
+    background-color: lightcoral;
+}
+
+#topDivRightDiv{
+    height: 100%;
+
+
+
+}
+
+#topDivLeftDiv{
+    
+}
+
+
+
+

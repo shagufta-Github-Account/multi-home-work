@@ -1,0 +1,37 @@
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#myDiv{
+    padding: 16px;
+    background-color: blueviolet;
+    border: 2px solid;
+    width: 180px;
+}
+button{
+    height: 30px;
+    width: 30px;
+}
+#firstDiv{
+    background-color: aqua;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#secDiv{
+    background-color: blue;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

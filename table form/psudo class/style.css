@@ -1,0 +1,18 @@
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+    background-image: linear-gradient(rgba(51, 23, 104, 0.5),rgba(51,23,104,0.5)), url(forest-8997952_640.jpg);
+    background-position: center;
+    background-size: cover;
+}
+
+#myDiv{
+    height: 200px;
+    width: 200px;
+    
+}

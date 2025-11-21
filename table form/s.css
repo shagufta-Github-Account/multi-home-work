@@ -1,0 +1,14 @@
+
+
+
+
+table{
+    border: 2px solid black;
+    width: 50%;
+    height: 600px;
+    color: rgb(38, 29, 168);
+    background-color: bisque; 
+    
+    
+    align-items: center;
+}
